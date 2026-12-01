@@ -1,0 +1,29 @@
+{
+  "repo": "ASUS-Transformer-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS Transformer",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS Transformer (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus",
+    "transformer"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/Transformer/3 Pro T303UA",
+      "slug": "asus-transformer-3-pro-t303ua-efi",
+      "title_en": "ASUS Transformer 3 Pro T303UA",
+      "folder": "ASUS-Transformer-3-Pro-T303UA",
+      "version": "1.0.8"
+    }
+  ]
+}
