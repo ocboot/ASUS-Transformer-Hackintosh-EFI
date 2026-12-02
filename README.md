@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **ASUS Transformer 3 Pro T303UA** — [EFI Download](https://github.com/ocboot/ASUS-Transformer-Hackintosh-EFI/releases/download/latest/ASUS-Transformer-3-Pro-T303UA-EFI.7z) · [Details](https://ocboot.com/asus-transformer-3-pro-t303ua-efi/)
+- **ASUS Transformer 3 Pro T303UA** — [EFI Download](https://github.com/ocboot/ASUS-Transformer-Hackintosh-EFI/releases/download/latest/ASUS-Transformer-3-Pro-T303UA-EFI.7z) · [Details](https://ocboot.com/asus-transformer-3-pro-t303ua-hackintosh-efi/)
 
 ## Installation Guide
 
