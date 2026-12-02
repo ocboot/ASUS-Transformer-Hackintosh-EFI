@@ -1,38 +1,34 @@
-# ASUS Transformer — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="ASUS Transformer Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-1-green.svg)](https://ocboot.com)
+<h1 align="center">ASUS Transformer — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **ASUS Transformer** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>ASUS Transformer</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **ASUS Transformer 3 Pro T303UA** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-Transformer-Hackintosh-EFI/releases/download/latest/ASUS-Transformer-3-Pro-T303UA-EFI.7z) · [Details](https://ocboot.com/asus-transformer-3-pro-t303ua-efi/) |
+- **ASUS Transformer 3 Pro T303UA** — [EFI Download](https://github.com/ocboot/ASUS-Transformer-Hackintosh-EFI/releases/download/latest/ASUS-Transformer-3-Pro-T303UA-EFI.7z) · [Details](https://ocboot.com/asus-transformer-3-pro-t303ua-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### ASUS Transformer 3 Pro T303UA
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Set DVMT Pre-Allocated in BIOS to 128MB.
+## Disclaimer
 
-Thunderbolt port is unreliable and sometimes fails to detect devices; touchscreen does not work.
-
-Wi-Fi does not support 5GHz networks.
-
-CFG Lock, Variable: 0x78
-`setup_var_3 0x78 0x0`
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/ASUS-Transformer-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
